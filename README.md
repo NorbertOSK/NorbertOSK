@@ -2,6 +2,8 @@
 
 [Website ↗](https://norbertok.com) · [LinkedIn ↗](https://www.linkedin.com/in/norberto-krucheski/) · [Email](mailto:contact@norbertok.com)
 
+[🇪🇸 Español](./README.es.md) · [🇧🇷 Português](./README.pt.md)
+
 **Full Stack Engineer & Tech Lead** building web, mobile and AI-powered products.
 
 ### Recent projects
